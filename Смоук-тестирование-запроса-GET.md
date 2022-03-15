@@ -1,4 +1,4 @@
-## 5 автотестов для смоук-тестирования запроса GET /posts?userId=<id>&title=<title> 
+## 5 автотестов для смоук-тестирования запроса GET/posts?userId=< id >&title=<title> 
 Тесты, написанные на языке JavaScript с использованием фреймворка Mocha, можно открыть по ссылке: [Get_checks](https://github.com/lena-demi/Portfolio/blob/main/GET_check.js)<br>
   
 Для тестирования использован JSONPlaceholder:<br>
